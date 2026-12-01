@@ -1,0 +1,146 @@
+{
+  "errors": {
+    "load": "Impossible de charger les données Local.",
+    "refreshAvailability": "Impossible de mettre à jour vos disponibilités.",
+    "invalidSlot": "Veuillez choisir une date et une plage horaire valides.",
+    "pastSlot": "Impossible d'ajouter une plage horaire déjà commencée ou passée.",
+    "overlap": "Cette plage horaire chevauche une disponibilité déjà ajoutée.",
+    "save": "Impossible d'enregistrer vos disponibilités.",
+    "updateBooking": "Impossible de mettre à jour la demande."
+  },
+  "messages": {
+    "saved": "Disponibilités enregistrées avec succès.",
+    "confirmed": "Demande confirmée.",
+    "rejected": "Demande refusée."
+  },
+  "tabs": {
+    "pending": "Nouvelles demandes",
+    "confirmed": "Confirmées",
+    "completed": "Terminées",
+    "cancelled": "Annulées"
+  },
+  "hero": {
+    "eyebrow": "ESPACE LOCAL BUDDY",
+    "title": "Bonjour, Local !",
+    "subtitle": "Gérez vos disponibilités pour que les Travelers trouvent un créneau adapté et vous envoient directement leurs demandes d'expérience.",
+    "home": "Voir la page d'accueil",
+    "myProfile": "Mon profil"
+  },
+  "stats": {
+    "profileScore": "Score du profil",
+    "profileScoreSub": "Niveau de complétion du profil Local",
+    "rating": "Évaluation",
+    "noRating": "Aucune",
+    "ratingSub": "Note du profil Buddy",
+    "bookings": "Demandes de réservation",
+    "bookingsSub": "Toutes les demandes qui vous sont envoyées"
+  },
+  "availability": {
+    "title": "Mes disponibilités",
+    "subtitle": "Ajoutez les jours et les créneaux où vous pouvez accueillir des clients.",
+    "date": "Date disponible",
+    "from": "De",
+    "to": "À",
+    "add": "Ajouter une date et une heure",
+    "saving": "Enregistrement...",
+    "save": "Enregistrer les disponibilités",
+    "empty": "Vous n'avez pas encore ajouté de disponibilité.",
+    "delete": "Supprimer"
+  },
+  "requests": {
+    "title": "Demandes d'expérience",
+    "subtitle": "Les demandes envoyées à votre profil Local.",
+    "filterLabel": "Filtrer les demandes d'expérience",
+    "details": "Détails de la demande",
+    "close": "Fermer",
+    "customer": "Traveler",
+    "statusLabel": "Statut",
+    "email": "E-mail",
+    "dateLabel": "Date de l'expérience",
+    "timeLabel": "Créneau",
+    "guestsLabel": "Invités",
+    "foodBudgetLabel": "Budget repas",
+    "extraBudgetLabel": "Budget supplémentaire",
+    "meetingAddressLabel": "Lieu de rendez-vous",
+    "messageLabel": "Message",
+    "serviceLabel": "Frais de service",
+    "paymentLabel": "Paiement",
+    "pagination": {
+      "previous": "Page précédente",
+      "next": "Page suivante",
+      "page": "Page {{page}} / {{total}}"
+    },
+    "emptyPending": "Aucune demande d'expérience en attente de confirmation.",
+    "emptyConfirmed": "Aucune demande d'expérience confirmée.",
+    "emptyCompleted": "Aucune expérience terminée.",
+    "emptyCancelled": "Aucune demande d'expérience annulée.",
+    "date": "Date : {{date}}",
+    "time_one": "Heure : {{start}} – {{end}} ({{count}} heure)",
+    "time_other": "Heure : {{start}} – {{end}} ({{count}} heures)",
+    "guests_one": "Nombre d'invités : {{count}} personne",
+    "guests_other": "Nombre d'invités : {{count}} personnes",
+    "meetingAddress": "Lieu de rendez-vous : {{address}}",
+    "language": "Langue : {{language}}",
+    "defaultLanguage": "Vietnamien",
+    "foodBudget": "Budget repas/personne : {{amount}}",
+    "extraBudget": "Budget supplémentaire estimé : {{amount}}",
+    "extraNote": "Les frais supplémentaires sont payés directement par le Traveler.",
+    "message": "Message : {{message}}"
+  },
+  "cancellationRequests": {
+    "title": "Demandes d'annulation",
+    "subtitle": "Réservations annulées pour votre profil Local.",
+    "empty": "Aucune demande d'annulation pour le moment.",
+    "date": "Date de l'expérience : {{date}}",
+    "requestedBy": "Demandé par",
+    "roles": {
+      "traveler": "Traveler",
+      "local": "Local",
+      "admin": "Admin",
+      "unknown": "Inconnu"
+    },
+    "reason": "Motif",
+    "noReason": "Aucun motif fourni.",
+    "noRefund": "Aucune demande de remboursement créée",
+    "refundAmount": "Montant du remboursement",
+    "providerRefundId": "Identifiant de transaction du remboursement",
+    "statusPENDING": "En attente de l'Admin",
+    "statusAPPROVED": "Approuvé",
+    "statusPROCESSING": "En cours",
+    "statusREFUNDED": "Remboursé",
+    "statusNO_REFUND": "Pas de remboursement · escrow réparti 50/50",
+    "statusREJECTED": "Refusé",
+    "statusFAILED": "Rapprochement manuel requis"
+  },
+  "status": {
+    "rejected": "Refusée",
+    "pending": "En attente de confirmation",
+    "confirmed": "Confirmée",
+    "cancelled": "Annulée"
+  },
+  "actions": {
+    "confirm": "Confirmer",
+    "reject": "Refuser",
+    "cancel": "Annuler la réservation",
+    "complete": "Terminer l'expérience",
+    "messageTraveler": "Envoyer un message au Traveler"
+  },
+  "cancellation": {
+    "eyebrow": "ANNULER L'EXPÉRIENCE",
+    "title": "Confirmer l'annulation de l'expérience",
+    "bookingDetails": "Traveler : {{name}} · {{start}}–{{end}}",
+    "refundTitle": "Le Traveler reçoit un remboursement de 100 %",
+    "refundDescription": "La demande de remboursement de 100 % sera envoyée à l'Admin. Les réservations en attente payées par portefeuille peuvent être remboursées automatiquement.",
+    "refundAmount": "Montant du remboursement : {{amount}}",
+    "unpaidTitle": "Cette réservation n'a pas été payée",
+    "unpaidDescription": "Aucun remboursement n'est dû. La réservation sera annulée après l'envoi du motif.",
+    "reasonLabel": "Motif de l'annulation (obligatoire)",
+    "reasonPlaceholder": "Expliquez à l'Admin et au Traveler pourquoi vous devez annuler...",
+    "close": "Fermer",
+    "submitting": "Envoi...",
+    "submit": "Confirmer l'annulation"
+  },
+  "refund": {
+    "noRefundPayout": "Aucun remboursement ; l'escrow a été réparti à 50 % pour l'Admin et 50 % pour le Local."
+  }
+}

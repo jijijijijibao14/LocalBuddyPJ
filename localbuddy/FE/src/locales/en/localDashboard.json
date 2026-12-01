@@ -1,0 +1,147 @@
+{
+  "errors": {
+    "load": "Couldn't load Local data.",
+    "refreshAvailability": "Couldn't refresh your availability.",
+    "invalidSlot": "Please choose a valid date and time range.",
+    "pastSlot": "You can't add a time slot that has already started or is in the past.",
+    "overlap": "This time slot overlaps with an availability you already added.",
+    "save": "Couldn't save your availability.",
+    "updateBooking": "Couldn't update the request."
+  },
+  "messages": {
+    "saved": "Availability saved successfully.",
+    "confirmed": "Request confirmed.",
+    "rejected": "Request declined."
+  },
+  "tabs": {
+    "pending": "New requests",
+    "confirmed": "Confirmed",
+    "completed": "Completed",
+    "cancelled": "Cancelled"
+  },
+  "hero": {
+    "eyebrow": "LOCAL BUDDY SPACE",
+    "title": "Hello, Local!",
+    "subtitle": "Manage your availability so Travelers can find a suitable time and send experience requests directly to you.",
+    "home": "View home page",
+    "myProfile": "My profile"
+  },
+  "stats": {
+    "profileScore": "Profile score",
+    "profileScoreSub": "Local profile completeness",
+    "rating": "Rating",
+    "noRating": "None yet",
+    "ratingSub": "Buddy profile rating",
+    "bookings": "Booking requests",
+    "bookingsSub": "All requests sent to you"
+  },
+  "availability": {
+    "title": "My availability",
+    "subtitle": "Add the days and time slots when you can host guests.",
+    "date": "Available date",
+    "from": "From",
+    "to": "To",
+    "add": "Add date and time",
+    "saving": "Saving...",
+    "save": "Save availability",
+    "empty": "You haven't added any availability yet.",
+    "delete": "Delete"
+  },
+  "availabilityLocked": "Complete your profile and verify your identity to manage availability.",
+  "requests": {
+    "title": "Experience requests",
+    "subtitle": "Requests sent to your Local profile.",
+    "filterLabel": "Filter experience requests",
+    "details": "Request details",
+    "close": "Close",
+    "customer": "Traveler",
+    "statusLabel": "Status",
+    "email": "Email",
+    "dateLabel": "Experience date",
+    "timeLabel": "Time slot",
+    "guestsLabel": "Guests",
+    "foodBudgetLabel": "Food budget",
+    "extraBudgetLabel": "Extra budget",
+    "meetingAddressLabel": "Meeting place",
+    "messageLabel": "Message",
+    "serviceLabel": "Service fee",
+    "paymentLabel": "Payment",
+    "pagination": {
+      "previous": "Previous page",
+      "next": "Next page",
+      "page": "Page {{page}} / {{total}}"
+    },
+    "emptyPending": "No experience requests are awaiting confirmation.",
+    "emptyConfirmed": "No experience requests have been confirmed.",
+    "emptyCompleted": "No experiences have been completed.",
+    "emptyCancelled": "No experience requests have been cancelled.",
+    "date": "Date: {{date}}",
+    "time_one": "Time: {{start}} – {{end}} ({{count}} hour)",
+    "time_other": "Time: {{start}} – {{end}} ({{count}} hours)",
+    "guests_one": "Guests: {{count}} person",
+    "guests_other": "Guests: {{count}} people",
+    "meetingAddress": "Meeting place: {{address}}",
+    "language": "Language: {{language}}",
+    "defaultLanguage": "Vietnamese",
+    "foodBudget": "Food budget/person: {{amount}}",
+    "extraBudget": "Estimated extra budget: {{amount}}",
+    "extraNote": "Extra costs are paid directly by the Traveler.",
+    "message": "Message: {{message}}"
+  },
+  "cancellationRequests": {
+    "title": "Cancellation requests",
+    "subtitle": "Cancelled bookings for your Local profile.",
+    "empty": "There are no cancellation requests yet.",
+    "date": "Experience date: {{date}}",
+    "requestedBy": "Requested by",
+    "roles": {
+      "traveler": "Traveler",
+      "local": "Local",
+      "admin": "Admin",
+      "unknown": "Unknown"
+    },
+    "reason": "Reason",
+    "noReason": "No reason was provided.",
+    "noRefund": "No refund request was created",
+    "refundAmount": "Refund amount",
+    "providerRefundId": "Refund transaction ID",
+    "statusPENDING": "Awaiting Admin review",
+    "statusAPPROVED": "Approved",
+    "statusPROCESSING": "Processing",
+    "statusREFUNDED": "Refunded",
+    "statusNO_REFUND": "No refund · escrow split 50/50",
+    "statusREJECTED": "Rejected",
+    "statusFAILED": "Manual reconciliation required"
+  },
+  "status": {
+    "rejected": "Declined",
+    "pending": "Pending confirmation",
+    "confirmed": "Confirmed",
+    "cancelled": "Cancelled"
+  },
+  "actions": {
+    "confirm": "Confirm",
+    "reject": "Decline",
+    "cancel": "Cancel booking",
+    "complete": "Complete experience",
+    "messageTraveler": "Message Traveler"
+  },
+  "cancellation": {
+    "eyebrow": "CANCEL EXPERIENCE",
+    "title": "Confirm experience cancellation",
+    "bookingDetails": "Traveler: {{name}} · {{start}}–{{end}}",
+    "refundTitle": "Traveler receives a 100% refund",
+    "refundDescription": "The 100% refund request will be sent to Admin for processing. Pending bookings paid by wallet may be refunded automatically.",
+    "refundAmount": "Refund amount: {{amount}}",
+    "unpaidTitle": "This booking has not been paid",
+    "unpaidDescription": "No refund is due. The booking will be cancelled after you submit a reason.",
+    "reasonLabel": "Cancellation reason (required)",
+    "reasonPlaceholder": "Tell Admin and the Traveler why you need to cancel...",
+    "close": "Close",
+    "submitting": "Submitting...",
+    "submit": "Confirm cancellation"
+  },
+  "refund": {
+    "noRefundPayout": "No refund was issued; escrow was split 50% to Admin and 50% to Local."
+  }
+}

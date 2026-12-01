@@ -1,0 +1,147 @@
+{
+  "errors": {
+    "load": "Không tải được dữ liệu Local.",
+    "refreshAvailability": "Không thể cập nhật lịch rảnh.",
+    "invalidSlot": "Vui lòng chọn ngày và khung giờ hợp lệ.",
+    "pastSlot": "Không thể thêm khung giờ đã bắt đầu hoặc trong quá khứ.",
+    "overlap": "Khung giờ này bị trùng với lịch rảnh đã thêm.",
+    "save": "Không thể lưu lịch rảnh.",
+    "updateBooking": "Không thể cập nhật yêu cầu."
+  },
+  "messages": {
+    "saved": "Đã lưu lịch rảnh thành công.",
+    "confirmed": "Đã xác nhận yêu cầu.",
+    "rejected": "Đã từ chối yêu cầu."
+  },
+  "tabs": {
+    "pending": "Yêu cầu mới",
+    "confirmed": "Đã xác nhận",
+    "completed": "Đã hoàn thành",
+    "cancelled": "Đã hủy"
+  },
+  "hero": {
+    "eyebrow": "KHÔNG GIAN LOCAL BUDDY",
+    "title": "Xin chào, Local!",
+    "subtitle": "Quản lý lịch rảnh để Traveler tìm được thời gian phù hợp và gửi yêu cầu trải nghiệm trực tiếp đến bạn.",
+    "home": "Xem trang chủ",
+    "myProfile": "Hồ sơ của tôi"
+  },
+  "stats": {
+    "profileScore": "Điểm hồ sơ",
+    "profileScoreSub": "Mức độ hoàn thiện hồ sơ Local",
+    "rating": "Đánh giá",
+    "noRating": "Chưa có",
+    "ratingSub": "Điểm đánh giá hồ sơ Buddy",
+    "bookings": "Yêu cầu đặt lịch",
+    "bookingsSub": "Tất cả yêu cầu gửi đến bạn"
+  },
+  "availability": {
+    "title": "Lịch rảnh của tôi",
+    "subtitle": "Thêm nhiều ngày và khung giờ bạn có thể nhận khách.",
+    "date": "Ngày rảnh",
+    "from": "Từ giờ",
+    "to": "Đến giờ",
+    "add": "Thêm ngày và giờ",
+    "saving": "Đang lưu...",
+    "save": "Lưu lịch rảnh",
+    "empty": "Bạn chưa thêm lịch rảnh nào.",
+    "delete": "Xóa"
+  },
+  "availabilityLocked": "Hoàn thiện hồ sơ và xác minh danh tính để cập nhật lịch rảnh.",
+  "requests": {
+    "title": "Yêu cầu trải nghiệm",
+    "subtitle": "Các yêu cầu gửi đến hồ sơ Local của bạn.",
+    "filterLabel": "Lọc yêu cầu trải nghiệm",
+    "details": "Chi tiết yêu cầu",
+    "close": "Đóng",
+    "customer": "Traveler",
+    "statusLabel": "Trạng thái",
+    "email": "Email",
+    "dateLabel": "Ngày trải nghiệm",
+    "timeLabel": "Khung giờ",
+    "guestsLabel": "Số khách",
+    "foodBudgetLabel": "Ngân sách ăn uống",
+    "extraBudgetLabel": "Ngân sách phát sinh",
+    "meetingAddressLabel": "Địa điểm gặp mặt",
+    "messageLabel": "Lời nhắn",
+    "serviceLabel": "Phí dịch vụ",
+    "paymentLabel": "Thanh toán",
+    "pagination": {
+      "previous": "Trang trước",
+      "next": "Trang tiếp",
+      "page": "Trang {{page}} / {{total}}"
+    },
+    "emptyPending": "Chưa có yêu cầu trải nghiệm nào đang chờ xác nhận.",
+    "emptyConfirmed": "Chưa có yêu cầu trải nghiệm nào đã xác nhận.",
+    "emptyCompleted": "Chưa có trải nghiệm nào hoàn thành.",
+    "emptyCancelled": "Chưa có yêu cầu trải nghiệm nào đã hủy.",
+    "date": "Ngày: {{date}}",
+    "time_one": "Giờ: {{start}} – {{end}} ({{count}} giờ)",
+    "time_other": "Giờ: {{start}} – {{end}} ({{count}} giờ)",
+    "guests_one": "Số khách: {{count}} người",
+    "guests_other": "Số khách: {{count}} người",
+    "meetingAddress": "Địa điểm gặp mặt: {{address}}",
+    "language": "Ngôn ngữ: {{language}}",
+    "defaultLanguage": "Tiếng Việt",
+    "foodBudget": "Ngân sách ăn uống/người: {{amount}}",
+    "extraBudget": "Ngân sách phát sinh dự kiến: {{amount}}",
+    "extraNote": "Chi phí phát sinh do Traveler thanh toán trực tiếp.",
+    "message": "Lời nhắn: {{message}}"
+  },
+  "cancellationRequests": {
+    "title": "Yêu cầu hủy chuyến",
+    "subtitle": "Các chuyến thuộc Local của bạn đã có yêu cầu hủy.",
+    "empty": "Chưa có yêu cầu hủy chuyến nào.",
+    "date": "Ngày trải nghiệm: {{date}}",
+    "requestedBy": "Người yêu cầu",
+    "roles": {
+      "traveler": "Traveler",
+      "local": "Local",
+      "admin": "Admin",
+      "unknown": "Không xác định"
+    },
+    "reason": "Lý do",
+    "noReason": "Không có lý do được cung cấp.",
+    "noRefund": "Không phát sinh yêu cầu hoàn tiền",
+    "refundAmount": "Số tiền hoàn",
+    "providerRefundId": "Mã giao dịch hoàn",
+    "statusPENDING": "Chờ Admin xử lý",
+    "statusAPPROVED": "Đã duyệt",
+    "statusPROCESSING": "Đang xử lý",
+    "statusREFUNDED": "Đã hoàn tiền",
+    "statusNO_REFUND": "Không hoàn · escrow chia 50/50",
+    "statusREJECTED": "Đã từ chối",
+    "statusFAILED": "Cần đối soát thủ công"
+  },
+  "status": {
+    "rejected": "Đã từ chối",
+    "pending": "Chờ xác nhận",
+    "confirmed": "Đã xác nhận",
+    "cancelled": "Đã hủy"
+  },
+  "actions": {
+    "confirm": "Xác nhận",
+    "reject": "Từ chối",
+    "cancel": "Hủy lịch",
+    "complete": "Hoàn thành trải nghiệm",
+    "messageTraveler": "Nhắn tin cho Traveler"
+  },
+  "cancellation": {
+    "eyebrow": "HỦY TRẢI NGHIỆM",
+    "title": "Xác nhận hủy trải nghiệm",
+    "bookingDetails": "Traveler: {{name}} · {{start}}–{{end}}",
+    "refundTitle": "Traveler được hoàn 100%",
+    "refundDescription": "Yêu cầu hoàn 100% sẽ được gửi Admin xử lý. Lịch đang chờ thanh toán bằng ví có thể được hoàn tự động.",
+    "refundAmount": "Số tiền hoàn: {{amount}}",
+    "unpaidTitle": "Lịch này chưa được thanh toán",
+    "unpaidDescription": "Không phát sinh khoản hoàn. Lịch sẽ được hủy sau khi bạn gửi lý do.",
+    "reasonLabel": "Lý do hủy (bắt buộc)",
+    "reasonPlaceholder": "Cho Admin và Traveler biết lý do bạn cần hủy chuyến...",
+    "close": "Đóng",
+    "submitting": "Đang gửi...",
+    "submit": "Xác nhận hủy"
+  },
+  "refund": {
+    "noRefundPayout": "Không hoàn tiền; escrow đã được chia 50% cho Admin và 50% cho Local."
+  }
+}

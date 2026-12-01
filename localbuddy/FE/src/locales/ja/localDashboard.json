@@ -1,0 +1,146 @@
+{
+  "errors": {
+    "load": "Local のデータを読み込めませんでした。",
+    "refreshAvailability": "空き時間を更新できませんでした。",
+    "invalidSlot": "有効な日付と時間帯を選択してください。",
+    "pastSlot": "すでに開始している、または過去の時間帯は追加できません。",
+    "overlap": "この時間帯は追加済みの空き時間と重複しています。",
+    "save": "空き時間を保存できませんでした。",
+    "updateBooking": "リクエストを更新できませんでした。"
+  },
+  "messages": {
+    "saved": "空き時間を保存しました。",
+    "confirmed": "リクエストを承認しました。",
+    "rejected": "リクエストを辞退しました。"
+  },
+  "tabs": {
+    "pending": "新規リクエスト",
+    "confirmed": "確認済み",
+    "completed": "完了",
+    "cancelled": "キャンセル済み"
+  },
+  "hero": {
+    "eyebrow": "LOCAL BUDDY スペース",
+    "title": "こんにちは、Local さん！",
+    "subtitle": "空き時間を管理して、Traveler が都合の良い時間を見つけ、体験リクエストを直接送れるようにしましょう。",
+    "home": "ホームを見る",
+    "myProfile": "マイプロフィール"
+  },
+  "stats": {
+    "profileScore": "プロフィールスコア",
+    "profileScoreSub": "Local プロフィールの完成度",
+    "rating": "評価",
+    "noRating": "まだありません",
+    "ratingSub": "Buddy プロフィールの評価",
+    "bookings": "予約リクエスト",
+    "bookingsSub": "あなたに届いたすべてのリクエスト"
+  },
+  "availability": {
+    "title": "私の空き時間",
+    "subtitle": "ゲストを受け入れられる日付と時間帯を追加してください。",
+    "date": "空き日",
+    "from": "開始時刻",
+    "to": "終了時刻",
+    "add": "日付と時間を追加",
+    "saving": "保存中...",
+    "save": "空き時間を保存",
+    "empty": "空き時間はまだ追加されていません。",
+    "delete": "削除"
+  },
+  "requests": {
+    "title": "体験リクエスト",
+    "subtitle": "あなたの Local プロフィールに届いたリクエスト。",
+    "filterLabel": "体験リクエストを絞り込む",
+    "details": "リクエストの詳細",
+    "close": "閉じる",
+    "customer": "Traveler",
+    "statusLabel": "ステータス",
+    "email": "メール",
+    "dateLabel": "体験日",
+    "timeLabel": "時間帯",
+    "guestsLabel": "ゲスト数",
+    "foodBudgetLabel": "飲食予算",
+    "extraBudgetLabel": "追加予算",
+    "meetingAddressLabel": "待ち合わせ場所",
+    "messageLabel": "メッセージ",
+    "serviceLabel": "サービス料金",
+    "paymentLabel": "支払い",
+    "pagination": {
+      "previous": "前のページ",
+      "next": "次のページ",
+      "page": "{{page}} / {{total}} ページ"
+    },
+    "emptyPending": "確認待ちの体験リクエストはありません。",
+    "emptyConfirmed": "確認済みの体験リクエストはありません。",
+    "emptyCompleted": "完了した体験はありません。",
+    "emptyCancelled": "キャンセルされた体験リクエストはありません。",
+    "date": "日付：{{date}}",
+    "time_one": "時間：{{start}} – {{end}}（{{count}}時間）",
+    "time_other": "時間：{{start}} – {{end}}（{{count}}時間）",
+    "guests_one": "ゲスト数：{{count}}名",
+    "guests_other": "ゲスト数：{{count}}名",
+    "meetingAddress": "待ち合わせ場所：{{address}}",
+    "language": "言語：{{language}}",
+    "defaultLanguage": "ベトナム語",
+    "foodBudget": "1人あたりの飲食予算：{{amount}}",
+    "extraBudget": "想定される追加予算：{{amount}}",
+    "extraNote": "追加費用は Traveler が直接支払います。",
+    "message": "メッセージ：{{message}}"
+  },
+  "cancellationRequests": {
+    "title": "キャンセルリクエスト",
+    "subtitle": "あなたのLocalプロフィールに紐づくキャンセル済み予約です。",
+    "empty": "キャンセルリクエストはありません。",
+    "date": "体験日：{{date}}",
+    "requestedBy": "申請者",
+    "roles": {
+      "traveler": "Traveler",
+      "local": "Local",
+      "admin": "Admin",
+      "unknown": "不明"
+    },
+    "reason": "理由",
+    "noReason": "理由は記載されていません。",
+    "noRefund": "返金リクエストはありません",
+    "refundAmount": "返金額",
+    "providerRefundId": "返金取引ID",
+    "statusPENDING": "Adminの確認待ち",
+    "statusAPPROVED": "承認済み",
+    "statusPROCESSING": "処理中",
+    "statusREFUNDED": "返金済み",
+    "statusNO_REFUND": "返金なし · エスクローを50/50で分配",
+    "statusREJECTED": "却下",
+    "statusFAILED": "手動での照合が必要"
+  },
+  "status": {
+    "rejected": "辞退済み",
+    "pending": "確認待ち",
+    "confirmed": "確認済み",
+    "cancelled": "キャンセル済み"
+  },
+  "actions": {
+    "confirm": "承認",
+    "reject": "辞退",
+    "cancel": "予約をキャンセル",
+    "complete": "体験を完了",
+    "messageTraveler": "Traveler にメッセージを送る"
+  },
+  "cancellation": {
+    "eyebrow": "体験をキャンセル",
+    "title": "体験のキャンセルを確定",
+    "bookingDetails": "Traveler：{{name}} · {{start}}–{{end}}",
+    "refundTitle": "Travelerに100%返金されます",
+    "refundDescription": "100%返金の申請はAdminに送られます。保留中でウォレット払いの予約は自動返金される場合があります。",
+    "refundAmount": "返金額：{{amount}}",
+    "unpaidTitle": "この予約は未払いです",
+    "unpaidDescription": "返金は発生しません。理由を送信すると予約がキャンセルされます。",
+    "reasonLabel": "キャンセル理由（必須）",
+    "reasonPlaceholder": "キャンセルが必要な理由をAdminとTravelerに伝えてください...",
+    "close": "閉じる",
+    "submitting": "送信中...",
+    "submit": "キャンセルを確定"
+  },
+  "refund": {
+    "noRefundPayout": "返金はなく、エスクローをAdminとLocalに50%ずつ分配しました。"
+  }
+}

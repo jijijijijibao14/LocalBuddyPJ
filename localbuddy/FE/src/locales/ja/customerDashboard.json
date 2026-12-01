@@ -1,0 +1,97 @@
+{
+  "errors": {
+    "bookings": "予約リクエストを読み込めませんでした。プロフィール情報は引き続き確認できます。",
+    "profile": "最新のプロフィール情報を読み込めませんでした。"
+  },
+  "eyebrow": "パーソナルスペース",
+  "welcome": "おかえりなさい、{{name}}さん！👋",
+  "defaultName": "ゲスト",
+  "subtitle": "プロフィールと今後の体験を管理しましょう。",
+  "accountPill": "Local Buddy アカウント",
+  "stats": {
+    "profileScore": "プロフィールスコア",
+    "profileScoreSub": "情報は最新です",
+    "rating": "評価",
+    "ratingSub": "コミュニティから",
+    "bookings": "予約リクエスト",
+    "bookingsSub": "すべてのリクエスト"
+  },
+  "profile": {
+    "title": "個人プロフィール",
+    "update": "プロフィールを更新",
+    "defaultUser": "Local Buddy ユーザー",
+    "noEmail": "メールアドレス未登録",
+    "kycDefault": "eKYC 未認証",
+    "phone": "電話番号",
+    "notUpdated": "未更新",
+    "role": "アカウントの役割"
+  },
+  "bookings": {
+    "title": "あなたの体験リクエスト",
+    "refresh": "更新",
+    "filterLabel": "ステータスでリクエストを絞り込む",
+    "emptyStatus": "このステータスのリクエストはありません。",
+    "previous": "前のページ",
+    "next": "次のページ",
+    "page": "{{page}} / {{total}} ページ",
+    "details": "リクエストの詳細",
+    "close": "閉じる",
+    "buddy": "Local Buddy",
+    "status": "ステータス",
+    "dateTime": "日時",
+    "guestsLabel": "人数 / 言語",
+    "payment": "支払い",
+    "foodBudgetLabel": "飲食予算",
+    "meetingAddressLabel": "待ち合わせ場所",
+    "message": "メッセージ",
+    "defaultBuddy": "Local Buddy",
+    "paid": "支払い済み（{{method}}）",
+    "methodWallet": "Local ウォレット",
+    "unpaid": "料金未払い",
+    "guests_one": "{{count}}名",
+    "guests_other": "{{count}}名",
+    "defaultLanguage": "ベトナム語",
+    "service": "サービス",
+    "foodBudget": "想定の飲食予算：1人あたり {{amount}} VND",
+    "meetingAddress": "待ち合わせ場所：{{address}}",
+    "payTitle": "ウォレットまたは VNPAY-QR でサービス料金を支払う",
+    "payNow": "今すぐ支払う"
+  },
+  "status": {
+    "pending": "確認待ち",
+    "confirmed": "確認済み",
+    "completed": "完了",
+    "cancelled": "キャンセル済み"
+  },
+  "empty": {
+    "title": "体験リクエストはまだありません",
+    "desc": "あなたに合ったローカルバディを探しましょう。",
+    "cta": "Local Buddy を探す"
+  },
+  "explore": {
+    "title": "探索を始めよう",
+    "coffee": "カフェとスローライフの隠れ家",
+    "food": "地元の味",
+    "travel": "海、山、そして観光スポット"
+  },
+  "support": {
+    "title": "サポートと安全",
+    "body": "パスワードや支払い情報は共有しないでください。予約に問題がある場合はサポートにお問い合わせください。",
+    "hotline": "24時間365日のカスタマーサポート"
+  },
+  "refunds": {
+    "title": "返金履歴",
+    "empty": "返金リクエストはありません。",
+    "amount": "返金額",
+    "providerRefundId": "返金取引ID",
+    "history": "処理履歴",
+    "cancelBooking": "キャンセルを申請",
+    "statusPENDING": "管理者の対応待ち",
+    "statusAPPROVED": "承認済み",
+    "statusPROCESSING": "処理中",
+    "statusREFUNDED": "返金済み",
+    "statusNO_REFUND": "返金なし・エスクローを50/50で分配",
+    "statusREJECTED": "拒否済み",
+    "statusFAILED": "手動照合が必要"
+  }
+}
